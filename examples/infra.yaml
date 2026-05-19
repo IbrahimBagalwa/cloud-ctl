@@ -1,0 +1,8 @@
+servers:
+  - name: web-1
+    cpu: 2
+    memory: 4
+
+  - name: db-1
+    cpu: 4
+    memory: 8
